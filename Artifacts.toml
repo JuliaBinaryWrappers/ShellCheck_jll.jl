@@ -1,0 +1,71 @@
+[[ShellCheck]]
+arch = "aarch64"
+git-tree-sha1 = "155b5c3542dee93f1ace8e1dca6d61e96fc2d76c"
+os = "macos"
+
+    [[ShellCheck.download]]
+    sha256 = "e4866e0447fe06937ac157ef30ec129ae956469e1ea667fb3f653019508cc741"
+    url = "https://github.com/JuliaBinaryWrappers/ShellCheck_jll.jl/releases/download/ShellCheck-v0.11.0+0/ShellCheck.v0.11.0.aarch64-apple-darwin.tar.gz"
+[[ShellCheck]]
+arch = "aarch64"
+git-tree-sha1 = "ddc7b714b6591feb32a4d90b3a110757c71ceb04"
+libc = "glibc"
+os = "linux"
+
+    [[ShellCheck.download]]
+    sha256 = "8ac2fd44403f555ec52f706a63281bdd4b9921e8b16b1ed1184ba93564869514"
+    url = "https://github.com/JuliaBinaryWrappers/ShellCheck_jll.jl/releases/download/ShellCheck-v0.11.0+0/ShellCheck.v0.11.0.aarch64-linux-gnu.tar.gz"
+[[ShellCheck]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "84ecb1d4bb61654c541a326acd4d7cf267acac1b"
+libc = "glibc"
+os = "linux"
+
+    [[ShellCheck.download]]
+    sha256 = "513cb1da50cd2eda04a14e57073077b99925bada0f3fab75ef2985fef4388d29"
+    url = "https://github.com/JuliaBinaryWrappers/ShellCheck_jll.jl/releases/download/ShellCheck-v0.11.0+0/ShellCheck.v0.11.0.armv6l-linux-gnueabihf.tar.gz"
+[[ShellCheck]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "84ecb1d4bb61654c541a326acd4d7cf267acac1b"
+libc = "glibc"
+os = "linux"
+
+    [[ShellCheck.download]]
+    sha256 = "513cb1da50cd2eda04a14e57073077b99925bada0f3fab75ef2985fef4388d29"
+    url = "https://github.com/JuliaBinaryWrappers/ShellCheck_jll.jl/releases/download/ShellCheck-v0.11.0+0/ShellCheck.v0.11.0.armv7l-linux-gnueabihf.tar.gz"
+[[ShellCheck]]
+arch = "riscv64"
+git-tree-sha1 = "e4b9201b2d6fce15458e4081dccfb5032996bda8"
+libc = "glibc"
+os = "linux"
+
+    [[ShellCheck.download]]
+    sha256 = "f5c779bfb4300f251250cf75a1f0a634e32ca8f72e77cf86151837969dc3905e"
+    url = "https://github.com/JuliaBinaryWrappers/ShellCheck_jll.jl/releases/download/ShellCheck-v0.11.0+0/ShellCheck.v0.11.0.riscv64-linux-gnu.tar.gz"
+[[ShellCheck]]
+arch = "x86_64"
+git-tree-sha1 = "c3b0fd639b8b2cea9711c9b96819870eaa95e3f5"
+os = "macos"
+
+    [[ShellCheck.download]]
+    sha256 = "1974b1cc9959aaca60c0b0c4fe9553a57ce22888043bada9d9ba46ac06ad894a"
+    url = "https://github.com/JuliaBinaryWrappers/ShellCheck_jll.jl/releases/download/ShellCheck-v0.11.0+0/ShellCheck.v0.11.0.x86_64-apple-darwin.tar.gz"
+[[ShellCheck]]
+arch = "x86_64"
+git-tree-sha1 = "31a4467d1371c79f618dd83c937ebb31662335cc"
+libc = "glibc"
+os = "linux"
+
+    [[ShellCheck.download]]
+    sha256 = "f58da2e49bdbaf819628a3e1cae5e187e9a4d7a87c8f20544255b51c616afc53"
+    url = "https://github.com/JuliaBinaryWrappers/ShellCheck_jll.jl/releases/download/ShellCheck-v0.11.0+0/ShellCheck.v0.11.0.x86_64-linux-gnu.tar.gz"
+[[ShellCheck]]
+arch = "x86_64"
+git-tree-sha1 = "666541e4a42f7ebf8ba37a4ac4a88e527cc73af3"
+os = "windows"
+
+    [[ShellCheck.download]]
+    sha256 = "7919729ae12ba0a9bb6472251ca691c51076f15e919f7ff2182465a2b83fc476"
+    url = "https://github.com/JuliaBinaryWrappers/ShellCheck_jll.jl/releases/download/ShellCheck-v0.11.0+0/ShellCheck.v0.11.0.x86_64-w64-mingw32.tar.gz"
